@@ -15,3 +15,5 @@ A lightweight Python tool for analyzing football (soccer) player and team statis
 bash
 pip install pandas
 
+thank you
+
